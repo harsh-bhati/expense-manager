@@ -2,8 +2,13 @@
 
 A full-stack application to track daily expenses with automatic categorization, CSV import, and anomaly detection.
 
-## Features
 
+<img width="1798" height="833" alt="dashboard" src="https://github.com/user-attachments/assets/5dea20db-a6ee-4932-8428-2c8444e82b5d" />
+<img width="1450" height="840" alt="adding expense" src="https://github.com/user-attachments/assets/854a259e-ba29-45e1-9983-aa0ffa82ad05" />
+<img width="1668" height="798" alt="uploading csv file" src="https://github.com/user-attachments/assets/942d4aa7-cfa6-4530-913b-8593c80f634e" />
+<img width="1795" height="852" alt="all expenses" src="https://github.com/user-attachments/assets/93df1826-7425-4003-94ce-05fd6cc5bdcc" />
+
+## Features
 - **Add Expense Manually**: Date, Amount, Vendor Name, Description. Category is auto-assigned from vendor (e.g., Swiggy → Food).
 - **Upload via CSV**: Bulk import expenses. Expected columns: `date`, `amount`, `vendor` (or `vendorName`), `description`.
 - **Rule-Based Categorization**: Built-in vendor-to-category mapping (Swiggy, Zomato → Food; Amazon, Flipkart → Shopping; etc.).
