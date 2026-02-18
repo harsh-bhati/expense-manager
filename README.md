@@ -1,4 +1,4 @@
-# Mini Expense Manager
+# Expense Manager
 
 A full-stack application to track daily expenses with automatic categorization, CSV import, and anomaly detection.
 
