@@ -28,25 +28,7 @@ A full-stack application to track daily expenses with automatic categorization, 
 - PostgreSQL
 - Maven
 
-## Setup
 
-### 1. Database
-
-Create a PostgreSQL database:
-
-```sql
-CREATE DATABASE expense_manager;
-```
-
-### 2. Backend Configuration
-
-Edit `expense-manager-backend/src/main/resources/application.properties` if needed:
-
-```properties
-spring.datasource.url=jdbc:postgresql://localhost:5432/expense_manager
-spring.datasource.username=postgres
-spring.datasource.password=postgres
-```
 
 ### 3. Run Backend
 
@@ -102,10 +84,4 @@ Frontend runs at http://localhost:5173 with API proxy to backend.
 | POST | /api/expenses/upload | Upload CSV |
 | GET | /api/expenses/dashboard?year=&month= | Dashboard data |
 | GET | /api/expenses/category/{category} | Filter by category |
-
-## Troubleshooting
-
-**"column anomaly does not exist"**: The app runs an automatic migration on startup. If the error persists, run manually:
-```bash
-psql -U postgres -d expense_manager -f expense-manager-backend/add-anomaly-column.sql
 ```
